@@ -1,0 +1,6 @@
+{
+  "name": "Sequent",
+  "description": "Agentic collaborative platform for human-led mathematical discovery, manual formalization, RAG premise retrieval, vector-space inspection, dynamic proof mind mapping, and audited open-science publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
